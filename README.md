@@ -1,6 +1,6 @@
-# FinFlow — Finance Dashboard (demo)
+# FinanceTracker — Finance Dashboard (demo)
 
-A small **React + TypeScript + Vite** dashboard that visualizes mock personal finance data. It is **frontend-only** (no backend): roles and persistence are simulated for evaluation.
+A small **React + TypeScript + Vite** dashboard that visualizes mock personal finance data. It is **frontend-only** (no backend).
 
 ## Quick start
 
@@ -59,5 +59,3 @@ src/
 5. Use macOS **Screenshot** or **QuickTime Screen Recording** for a short walkthrough.
 
 ---
-
-Built for a frontend take-home / portfolio piece: **clear UI, responsive layout, explicit state, and role-based UI behavior** without a backend.
